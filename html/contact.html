@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contacto | Generation - Soporte IT</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+  <script defer src="../js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="../index.html" aria-label="Ir al inicio">
+        <span class="brand-mark">G</span><span class="brand-text">Generation</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav"><span class="sr-only">Abrir menú</span>☰</button>
+      <nav id="site-nav" class="site-nav" aria-label="Navegación principal">
+        <a href="../index.html">Inicio</a>
+        <a href="./about.html">Sobre Generation</a>
+        <a href="./bootcamp.html">Bootcamp</a>
+        <a href="./curriculum.html">Plan de estudios</a>
+        <a href="./admissions.html">Admisiones</a>
+        <a href="./faq.html">FAQ</a>
+        <a class="btn btn-small" href="./contact.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="../index.html">Inicio</a> / Contacto</div>
+        <h1 class="page-title">Contacto</h1>
+        <p class="page-sub">Envíanos un mensaje (validación en el navegador).</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        
+<div class="two-col">
+  <div class="card">
+    <h2 class="h3">Formulario</h2>
+    <form id="contact-form" class="form" novalidate>
+      <div class="field">
+        <label for="name">Nombre</label>
+        <input id="name" name="name" type="text" autocomplete="name" placeholder="Tu nombre" required />
+        <div id="err-name" class="error" aria-live="polite"></div>
+      </div>
+
+      <div class="field">
+        <label for="email">Correo</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="tucorreo@ejemplo.com" required />
+        <div id="err-email" class="error" aria-live="polite"></div>
+      </div>
+
+      <div class="field">
+        <label for="topic">Tema</label>
+        <select id="topic" name="topic" required>
+          <option value="">Selecciona…</option>
+          <option value="cohortes">Próximas cohortes</option>
+          <option value="contenido">Contenido del bootcamp</option>
+          <option value="requisitos">Requisitos</option>
+          <option value="otros">Otros</option>
+        </select>
+        <div id="err-topic" class="error" aria-live="polite"></div>
+      </div>
+
+      <div class="field">
+        <label for="message">Mensaje</label>
+        <textarea id="message" name="message" placeholder="Escribe tu mensaje…" required></textarea>
+        <div id="err-message" class="error" aria-live="polite"></div>
+        <div class="help">Mínimo 10 caracteres.</div>
+      </div>
+
+      <button class="btn" type="submit">Enviar</button>
+      <div id="form-status" style="margin-top:.6rem"></div>
+    </form>
+  </div>
+
+  <aside class="panel">
+    <h3 class="h4">Info</h3>
+    <p class="muted">Puedes adaptar este sitio para conectarlo a un backend (PHP, Node, etc.) y enviar correos reales.</p>
+    <p class="muted"><strong>Horario:</strong> Lun–Vie, 9:00–18:00</p>
+  </aside>
+</div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand footer-brand"><span class="brand-mark">G</span><span class="brand-text">Generation</span></div>
+        <p class="muted">Bootcamp de Soporte IT — sitio de ejemplo funcional (HTML/CSS/JS).</p>
+      </div>
+      <div>
+        <h3 class="h4">Navegación</h3>
+        <ul class="footer-links">
+          <li><a href="./about.html">Sobre</a></li>
+          <li><a href="./bootcamp.html">Bootcamp</a></li>
+          <li><a href="./curriculum.html">Plan</a></li>
+          <li><a href="./admissions.html">Admisiones</a></li>
+          <li><a href="./contact.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="h4">Legal</h3>
+        <ul class="footer-links">
+          <li><a href="./privacy.html">Privacidad</a></li>
+          <li><a href="./terms.html">Términos</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <small>© <span id="year"></span> Generation. Todos los derechos reservados.</small>
+      <button class="to-top" type="button" aria-label="Volver arriba">↑</button>
+    </div>
+  </footer>
+</body>
+</html>
